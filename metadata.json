@@ -1,0 +1,8 @@
+{
+  "name": "山间物集",
+  "description": "藏地高原风物甄选与主理人分享工作台，涵盖风物检索、购物袋与空状态、常用收货地址、画报素材、团长申请、团队雷达与直播引流收益中心。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

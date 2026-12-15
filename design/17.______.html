@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>搜索与发现 · 山间物集</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="90248897d137e9e2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'tsampa-cream': '#F7F3EC',
+        'tibetan-indigo': '#1F3A5F',
+        'brick-red': '#C75B39',
+        'ghee-gold': '#C9A24D',
+        'ghee-gold-soft': '#FFEFD4',
+        'brick-red-soft': '#FFEDE8',
+        'neutral-muted': '#93908B',
+        'success': '#2E6F40',
+        'success-soft': '#E8F5EC',
+        'light-primary': '#1F3A5F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF1FF',
+        'light-on-primary-container': '#143155',
+        'light-secondary': '#A13F1F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE8',
+        'light-on-secondary-container': '#5E1600',
+        'light-tertiary': '#795905',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD4',
+        'light-on-tertiary-container': '#402D00',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAFAFA',
+        'light-surface-container': '#F5F5F3',
+        'light-surface-container-high': '#EAEAE6',
+        'light-on-surface': '#1C1C18',
+        'light-on-surface-variant': '#605E59',
+        'light-outline': '#797771',
+        'light-outline-variant': '#EAEAE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif SC"', 'sans-serif'],
+        'headline': ['"Noto Serif SC"', 'sans-serif'],
+        'title': ['"Noto Sans SC"', 'sans-serif'],
+        'body': ['"Noto Sans SC"', 'sans-serif'],
+        'label': ['"Noto Sans SC"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col pb-2xl">
+    <!-- Contextual Search Header -->
+    <header class="px-lg py-md bg-light-surface sticky top-0 z-20 flex items-center gap-sm border-b border-light-outline-variant">
+      <a href="../category-pure-white/CategoryPureWhite.html" aria-label="返回" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface shrink-0 hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]">arrow_back_ios_new</span>
+      </a>
+      <form id="search-form" class="flex-1 flex items-center gap-sm bg-light-surface-container-low rounded-full px-md py-xs border border-light-outline-variant focus-within:border-light-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0">search</span>
+        <input id="search-input" type="search" value="藏香" placeholder="搜寻藏地风物、功效或礼盒" aria-label="搜索风物" class="w-full bg-transparent border-0 p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <button id="clear-btn" type="button" aria-label="清空" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-light-on-surface-variant hover:text-light-on-surface shrink-0">
+          <span class="material-symbols-outlined text-[16px]">close</span>
+        </button>
+      </form>
+      <button id="submit-btn" type="button" class="shrink-0 font-body text-label-md text-light-primary px-xs py-xs" data-design-text-token="label-md">搜索</button>
+    </header>
+
+    <main class="flex-1 px-lg py-lg flex flex-col gap-xl">
+      <!-- Recent & Hot Keywords -->
+      <section aria-label="推荐搜索" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">高原热搜</h2>
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">点击快速筛选</span>
+        </div>
+        <div class="flex flex-wrap gap-sm" id="keyword-chips">
+          <button type="button" data-kw="藏香" class="kw-chip px-md py-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">尼木藏香</button>
+          <button type="button" data-kw="野蜜" class="kw-chip px-md py-xs rounded-full bg-light-surface-container-low text-light-on-surface font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">林芝野蜜</button>
+          <button type="button" data-kw="藏茶" class="kw-chip px-md py-xs rounded-full bg-light-surface-container-low text-light-on-surface font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">熟藏茶砖</button>
+          <button type="button" data-kw="足浴" class="kw-chip px-md py-xs rounded-full bg-light-surface-container-low text-light-on-surface font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">艾草足浴</button>
+          <button type="button" data-kw="藏红花" class="kw-chip px-md py-xs rounded-full bg-light-surface-container-low text-light-on-surface font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">那曲藏红花</button>
+          <button type="button" data-kw class="kw-chip px-md py-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">全部风物</button>
+        </div>
+      </section>
+
+      <!-- Results Header & Sort -->
+      <section aria-label="检索结果" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-sm">
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            共寻见 <span id="result-count" class="font-mono text-mono-sm text-light-on-surface tabular-nums">4</span> 件风物
+          </p>
+          <div class="flex items-center gap-md">
+            <button type="button" class="font-body text-label-sm text-light-primary" data-design-text-token="label-sm">综合</button>
+            <button type="button" class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">销量</button>
+            <button type="button" class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">价格</button>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="results-grid" class="grid grid-cols-2 gap-md items-stretch">
+          <a href="../product-detail-luxury/ProductDetailLuxury.html" data-tags="藏香 尼木 助眠 柏木" class="product-card flex flex-col gap-sm bg-light-surface-container-low rounded-md p-sm h-full">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0habywx8EE_schnMswZgLTV0c_KWiQ2aB3AE-MH8EoIbLbqvsTNZ4tJHKZDqpc5TqJksc4rNjA8w3iuS6uhEzr2jZ7tt7ECqFsE0BxVbscZCP0B0wnj9Zep6YsYv8MGcCEHBaLE9qM61IymuK83YlCAh8BpcKLW4yiNGbsoT0XGKiIwzlgwm_jF087NcvKlQ6XqXBdWmOwkL57unYQWYkxAzjT5ubL70txqg_4slwPwuFKwUwbQ" alt="尼木古法柏木藏香" class="w-full h-full object-cover" data-stitch-original-src="ba14156797612834===../../images/prod_incense.jpg">
+            </div>
+            <div class="flex flex-col gap-xs flex-1 justify-between pt-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-title-sm text-light-on-surface text-balance" data-design-text-token="title-sm">尼木古法柏木藏香</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">80g / 40支 · 助眠</p>
+              </div>
+              <div class="flex items-baseline gap-xs flex-wrap pt-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥128</span>
+                <span class="px-xs py-0 rounded-sm bg-light-secondary-container text-light-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">返 ¥19.2</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../product-detail-luxury/ProductDetailLuxury.html" data-tags="藏香 礼盒 送礼 檀香" class="product-card flex flex-col gap-sm bg-light-surface-container-low rounded-md p-sm h-full">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYPPHvUMngq_xksMWm3BUFq1EfrmKqI-o_aYFqY7tHy8S_iJWSt2DZ4KofwcxZGteKMDRDaUZqTy8lijmu3uctPTxs9WgvmpFyo27mNGvQ4KgtzogsCPu3GRDPerVMAPdxcLCkUS0zA-extFlyOqly0ZZZP-HczPXes5po6tMyG-sT7SI3evornG58PdCeI7YaMCHcLh71T_VL9O-GPkbVlkvLP92BaeyDDa_KOdqBH6DRKdc" alt="高原手作铜炉藏香礼盒" class="w-full h-full object-cover" data-stitch-original-src="77b29c0ac8fc8d60===../../images/prod_craft.jpg">
+            </div>
+            <div class="flex flex-col gap-xs flex-1 justify-between pt-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-title-sm text-light-on-surface text-balance" data-design-text-token="title-sm">手作铜炉藏香礼盒</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">礼盒装 · 雅赠佳选</p>
+              </div>
+              <div class="flex items-baseline gap-xs flex-wrap pt-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥268</span>
+                <span class="px-xs py-0 rounded-sm bg-light-secondary-container text-light-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">返 ¥40.2</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../product-detail-luxury/ProductDetailLuxury.html" data-tags="足浴 艾草 暖身 藏药" class="product-card flex flex-col gap-sm bg-light-surface-container-low rounded-md p-sm h-full">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBw9QMLWhsGchIWSak3Vlu3xXeVot6segl3BbfAeXbcESlPTwyuNdloAs3BqasHOXtM37quDBIygFZjRs-AKIdVh9VilBHqonI6t3oIAppxUVP00a4lHX-rpHDUbrx5yhQUumPMRAZGb40oESn4WpVTCYgOajsiLdP99AZU4gHAwxZOvzwsA2SFKo569OxrhNdLOP-Q8CH8B5jnSlSYfUy283dKF7b9H7qNpdQigwI7WRuoZJ6Unu4" alt="高原艾草藏药足浴包" class="w-full h-full object-cover" data-stitch-original-src="b43e6a86001441fe===../../images/prod_footbath.jpg">
+            </div>
+            <div class="flex flex-col gap-xs flex-1 justify-between pt-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-title-sm text-light-on-surface text-balance" data-design-text-token="title-sm">高原艾草藏药足浴包</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">450g / 15袋 · 暖身</p>
+              </div>
+              <div class="flex items-baseline gap-xs flex-wrap pt-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥98</span>
+                <span class="px-xs py-0 rounded-sm bg-light-secondary-container text-light-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">返 ¥14.7</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../product-detail-luxury/ProductDetailLuxury.html" data-tags="藏茶 熟藏茶砖 暖胃" class="product-card flex flex-col gap-sm bg-light-surface-container-low rounded-md p-sm h-full">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeRyLgRakR12XR-9VA-hKN-T7E8SRgkQe0GvecNwX43ybW4FLeOlThn2AxOVwMRQQkqWvsz3o-dGEEbzDeK8OS4t99B26TILlxa9-5FAqiA3GaHodQR66oKrveWXIFDf-3XFPqgdycbm-CgVI0ozZlDXx9QqyFVe7IF5tCNwpmnUOp9sqHpPSWYxe_Vb7kvCmC_y9xns3bAOuX9QAwmSBABUkWnLP46HDB5lfjaH-9DTWQ" alt="高原陈年熟藏茶砖" class="w-full h-full object-cover" data-stitch-original-src="42e53d9a66a7982d===../../images/prod_tea.jpg">
+            </div>
+            <div class="flex flex-col gap-xs flex-1 justify-between pt-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-title-sm text-light-on-surface text-balance" data-design-text-token="title-sm">高原陈年熟藏茶砖</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">350g / 砖 · 暖胃</p>
+              </div>
+              <div class="flex items-baseline gap-xs flex-wrap pt-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥168</span>
+                <span class="px-xs py-0 rounded-sm bg-light-secondary-container text-light-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">返 ¥25.2</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../product-detail-luxury/ProductDetailLuxury.html" data-tags="野蜜 林芝 蜂蜜" class="product-card flex flex-col gap-sm bg-light-surface-container-low rounded-md p-sm h-full">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqyl9J4nz-eOyFbw5F2tXr791BvgFfHO3f-6RDWfzQ9mLmuyDVDol1rzuXmxBC1tBBRMCKvWjXPN3UhatzQUEezOROJQACvzvq6ThSbVVqxptZZhdNX1sEe4tqPgpopaEajrQMwcW6OmfWGwIRqiEKrg0z0EsAugKvO1ekKwpX7EnlNtHsCHubMvHblorKeh3ghU_t5kmnH7A483lbfFZ4XmPMsNjQKQoZB2h10oZ4ObVpWQ" alt="林芝高山百花野蜜" class="w-full h-full object-cover" data-stitch-original-src="5cdf5a636e4da817===../../images/prod_honey.jpg">
+            </div>
+            <div class="flex flex-col gap-xs flex-1 justify-between pt-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-title-sm text-light-on-surface text-balance" data-design-text-token="title-sm">林芝高山百花野蜜</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">500g / 瓶 · 润养</p>
+              </div>
+              <div class="flex items-baseline gap-xs flex-wrap pt-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥158</span>
+                <span class="px-xs py-0 rounded-sm bg-light-secondary-container text-light-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">返 ¥23.7</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../product-detail-luxury/ProductDetailLuxury.html" data-tags="藏红花 那曲 滋补" class="product-card flex flex-col gap-sm bg-light-surface-container-low rounded-md p-sm h-full">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAQxLuYIYtngokpd9zVqu61Ns7dtUfSfhLI1eYDtkRATDnqyR14nd0NfDRCTZAGqN_WdlZRuYaTuCGvpZRJX7_b-6p7kcy7HG3gjkF2SlWDdvbDCmB99B_Ce2zlsPF_r-4lWidjpLDRK6AbYfBQZcJUxRC7K2m5SAxMIfSnHhfyp2bv-7mzpqB238o_bEyhUgeMI78y6sJcERiJo4P6JgyyDCJ5l_Ns-usga_tbU1ebixpoCQa" alt="那曲特级藏红花" class="w-full h-full object-cover" data-stitch-original-src="7d6ab337be5fa737===../../images/prod_saffron.jpg">
+            </div>
+            <div class="flex flex-col gap-xs flex-1 justify-between pt-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-title-sm text-light-on-surface text-balance" data-design-text-token="title-sm">那曲特级藏红花</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">5g / 礼罐 · 调养</p>
+              </div>
+              <div class="flex items-baseline gap-xs flex-wrap pt-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥298</span>
+                <span class="px-xs py-0 rounded-sm bg-light-secondary-container text-light-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">返 ¥44.7</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Empty Search State (shown when 0 matches) -->
+        <div id="empty-state" class="hidden flex-col items-center text-center py-2xl px-lg gap-md bg-light-surface-container-low rounded-lg">
+          <div class="w-40 h-28 overflow-hidden rounded-md bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCanymx3apdj-CSeSo2y8d9euR7q4i70sEWzMhfgeYJ_mkof1VsfUsEz8UCcu7GzTXAl0PiuaJR8yfth8hJHfHx_kScn7oVSzn0Ka9Ovgs53wBzTOxIpbpWaRDf1fsVQN_-kFZexMS22qTkaaWHsQp39w6GMLfI_t5IuyWXjtQNEFXorLrRhfmcxl3Y4hSeL32eqRgS_InTBu8WOWUkoosvBAhWWxYvXToOQuVm5eX3oRqZfyXe2lf_Ew" alt="山间云雾" class="w-full h-full object-cover" data-stitch-original-src="6c9bd42adec80422===../../images/empty_mountain.jpg">
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">未寻见相关风物</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">山风尚静，试试搜索「藏香」「野蜜」或浏览全部分类。</p>
+          </div>
+          <button id="reset-search-btn" type="button" class="px-xl py-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-md" data-design-text-token="label-md">查看全部风物</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const input = document.getElementById('search-input');
+      const clearBtn = document.getElementById('clear-btn');
+      const submitBtn = document.getElementById('submit-btn');
+      const form = document.getElementById('search-form');
+      const chips = document.querySelectorAll('.kw-chip');
+      const cards = document.querySelectorAll('.product-card');
+      const countEl = document.getElementById('result-count');
+      const gridEl = document.getElementById('results-grid');
+      const emptyEl = document.getElementById('empty-state');
+      const resetBtn = document.getElementById('reset-search-btn');
+
+      function applyFilter(raw) {
+        const q = (raw || '').trim();
+        let visible = 0;
+        cards.forEach(function (card) {
+          const tags = card.getAttribute('data-tags') || '';
+          const title = card.textContent || '';
+          const match = !q || tags.indexOf(q) !== -1 || title.indexOf(q) !== -1;
+          card.classList.toggle('hidden', !match);
+          if (match) visible += 1;
+        });
+        countEl.textContent = String(visible);
+        if (visible === 0) {
+          gridEl.classList.add('hidden');
+          emptyEl.classList.remove('hidden');
+          emptyEl.classList.add('flex');
+        } else {
+          gridEl.classList.remove('hidden');
+          emptyEl.classList.add('hidden');
+          emptyEl.classList.remove('flex');
+        }
+        chips.forEach(function (chip) {
+          const kw = chip.getAttribute('data-kw') || '';
+          const active = kw === q;
+          chip.classList.toggle('bg-light-primary-container', active);
+          chip.classList.toggle('text-light-on-primary-container', active);
+          chip.classList.toggle('bg-light-surface-container-low', !active);
+          chip.classList.toggle('text-light-on-surface', !active && kw !== '');
+        });
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const kw = chip.getAttribute('data-kw') || '';
+          input.value = kw;
+          applyFilter(kw);
+        });
+      });
+
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        applyFilter('');
+        input.focus();
+      });
+
+      submitBtn.addEventListener('click', function () {
+        applyFilter(input.value);
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        applyFilter(input.value);
+      });
+
+      resetBtn.addEventListener('click', function () {
+        input.value = '';
+        applyFilter('');
+      });
+
+      applyFilter(input.value);
+    })();
+  </script>
+
+
+</body></html>

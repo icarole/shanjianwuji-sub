@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tsampa-cream: #F7F3EC;
+  --color-tibetan-indigo: #1F3A5F;
+  --color-brick-red: #C75B39;
+  --color-ghee-gold: #C9A24D;
+  --color-ghee-gold-soft: #FFEFD4;
+  --color-brick-red-soft: #FFEDE8;
+  --color-neutral-muted: #93908B;
+  --color-success: #2E6F40;
+  --color-success-soft: #E8F5EC;
+
+  --color-light-primary: #1F3A5F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EBF1FF;
+  --color-light-on-primary-container: #143155;
+  --color-light-secondary: #A13F1F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEDE8;
+  --color-light-on-secondary-container: #5E1600;
+  --color-light-tertiary: #795905;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEFD4;
+  --color-light-on-tertiary-container: #402D00;
+
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAFAFA;
+  --color-light-surface-container: #F5F5F3;
+  --color-light-surface-container-high: #EAEAE6;
+  --color-light-on-surface: #1C1C18;
+  --color-light-on-surface-variant: #605E59;
+  --color-light-outline: #797771;
+  --color-light-outline-variant: #EAEAE6;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+
+  --font-display: "Noto Serif SC", Georgia, serif;
+  --font-headline: "Noto Serif SC", Georgia, serif;
+  --font-title: "Noto Sans SC", system-ui, sans-serif;
+  --font-body: "Noto Sans SC", system-ui, sans-serif;
+  --font-label: "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-light-on-surface);
+    background-color: var(--color-light-surface);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

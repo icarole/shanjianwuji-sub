@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>团队中心 · 团队雷达 · 山间物集</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="90248897d137e9e2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'tsampa-cream': '#F7F3EC',
+        'tibetan-indigo': '#1F3A5F',
+        'brick-red': '#C75B39',
+        'ghee-gold': '#C9A24D',
+        'ghee-gold-soft': '#FFEFD4',
+        'brick-red-soft': '#FFEDE8',
+        'neutral-muted': '#93908B',
+        'success': '#2E6F40',
+        'success-soft': '#E8F5EC',
+        'light-primary': '#1F3A5F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF1FF',
+        'light-on-primary-container': '#143155',
+        'light-secondary': '#A13F1F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE8',
+        'light-on-secondary-container': '#5E1600',
+        'light-tertiary': '#795905',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD4',
+        'light-on-tertiary-container': '#402D00',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAFAFA',
+        'light-surface-container': '#F5F5F3',
+        'light-surface-container-high': '#EAEAE6',
+        'light-on-surface': '#1C1C18',
+        'light-on-surface-variant': '#605E59',
+        'light-outline': '#797771',
+        'light-outline-variant': '#EAEAE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif SC"', 'sans-serif'],
+        'headline': ['"Noto Serif SC"', 'sans-serif'],
+        'title': ['"Noto Sans SC"', 'sans-serif'],
+        'body': ['"Noto Sans SC"', 'sans-serif'],
+        'label': ['"Noto Sans SC"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col pb-2xl">
+    <!-- Minimal Header -->
+    <header class="px-lg py-md bg-light-surface flex items-center justify-between sticky top-0 z-20">
+      <a href="../profile/Profile.html" aria-label="返回个人中心" class="inline-flex items-center justify-center w-[36px] h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface">
+        <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+      </a>
+      <h1 class="font-headline text-headline-sm text-light-on-surface tracking-widest" data-design-text-token="headline-sm">团队中心</h1>
+      <a href="../distribution/Distribution.html" class="px-md py-xs rounded-full bg-light-surface-container-low font-body text-label-md text-light-primary" data-design-text-token="label-md">邀请码</a>
+    </header>
+
+    <main class="flex-1 px-xl py-md flex flex-col gap-2xl">
+      <!-- Modern KPI Strip -->
+      <section class="grid grid-cols-3 gap-sm">
+        <div class="bg-light-surface-container-low rounded-lg p-md flex flex-col gap-xs">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">团队成员</span>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">24 人</span>
+        </div>
+        <div class="bg-light-surface-container-low rounded-lg p-md flex flex-col gap-xs">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">本月团队额</span>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">¥28,460</span>
+        </div>
+        <div class="bg-light-surface-container-low rounded-lg p-md flex flex-col gap-xs">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">团队贡献奖</span>
+          <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">+¥1,423</span>
+        </div>
+      </section>
+
+      <!-- Clean Tonal Team Radar Card -->
+      <section class="bg-light-surface-container-low rounded-xl p-xl flex flex-col gap-lg">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">团队能力雷达</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">综合评分 84.4 · 高于 89% 同级团长</p>
+          </div>
+          <span class="px-md py-xs rounded-full bg-light-surface-container-lowest text-light-primary font-body text-label-sm" data-design-text-token="label-sm">12月实时</span>
+        </div>
+
+        <div class="w-full flex items-center justify-center py-xs">
+          <svg viewBox="-16 0 312 230" class="w-full max-w-[300px] h-auto" role="img" aria-label="团队五维能力雷达图">
+            <polygon points="140,34 216,89 187,179 93,179 64,89" fill="#FFFFFF" stroke="#EAEAE6" stroke-width="1"></polygon>
+            <polygon points="140,61 191,98 171,158 109,158 89,98" fill="none" stroke="#EAEAE6" stroke-width="1"></polygon>
+            <polygon points="140,88 165,107 156,136 124,136 115,107" fill="none" stroke="#EAEAE6" stroke-width="1"></polygon>
+            <line x1="140" y1="115" x2="140" y2="34" stroke="#EAEAE6" stroke-width="1"></line>
+            <line x1="140" y1="115" x2="216" y2="89" stroke="#EAEAE6" stroke-width="1"></line>
+            <line x1="140" y1="115" x2="187" y2="179" stroke="#EAEAE6" stroke-width="1"></line>
+            <line x1="140" y1="115" x2="93" y2="179" stroke="#EAEAE6" stroke-width="1"></line>
+            <line x1="140" y1="115" x2="64" y2="89" stroke="#EAEAE6" stroke-width="1"></line>
+            <polygon points="140,44 205,94 182,172 103,166 75,93" fill="rgba(31, 58, 95, 0.16)" stroke="#1F3A5F" stroke-width="2"></polygon>
+            <circle cx="140" cy="44" r="3.5" fill="#C75B39"></circle>
+            <circle cx="205" cy="94" r="3.5" fill="#C75B39"></circle>
+            <circle cx="182" cy="172" r="3.5" fill="#C75B39"></circle>
+            <circle cx="103" cy="166" r="3.5" fill="#C75B39"></circle>
+            <circle cx="75" cy="93" r="3.5" fill="#C75B39"></circle>
+            <text x="140" y="20" text-anchor="middle" fill="#1C1C18" font-size="11" font-family="Noto Sans SC">拉新活跃 88</text>
+            <text x="224" y="92" text-anchor="start" fill="#1C1C18" font-size="11" font-family="Noto Sans SC">直播引流 91</text>
+            <text x="196" y="198" text-anchor="middle" fill="#1C1C18" font-size="11" font-family="Noto Sans SC">月度达标 85</text>
+            <text x="84" y="198" text-anchor="middle" fill="#1C1C18" font-size="11" font-family="Noto Sans SC">礼赠分享 76</text>
+            <text x="56" y="92" text-anchor="end" fill="#1C1C18" font-size="11" font-family="Noto Sans SC">复购率 82</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Active Team Members -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">核心团员动态</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">按本月贡献排序</span>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <div class="p-md rounded-md bg-light-surface-container-low flex items-center justify-between">
+            <div class="flex items-center gap-md">
+              <div class="w-[36px] h-[36px] rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-md">林</div>
+              <div class="flex flex-col">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">林晚 · 直属团员</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">出单 18 笔 · 直播拉新 26 人</span>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">+¥386.00</span>
+          </div>
+
+          <div class="p-md rounded-md bg-light-surface-container-low flex items-center justify-between">
+            <div class="flex items-center gap-md">
+              <div class="w-[36px] h-[36px] rounded-full bg-light-surface-container-high text-light-on-surface flex items-center justify-center font-headline text-label-md">周</div>
+              <div class="flex flex-col">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">周敏 · 直属团员</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">出单 14 笔 · 礼赠分享 9 次</span>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">+¥294.50</span>
+          </div>
+
+          <div class="p-md rounded-md bg-light-surface-container-low flex items-center justify-between">
+            <div class="flex items-center gap-md">
+              <div class="w-[36px] h-[36px] rounded-full bg-light-surface-container-high text-light-on-surface flex items-center justify-center font-headline text-label-md">苏</div>
+              <div class="flex flex-col">
+                <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">苏明远 · 实习团长</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">出单 11 笔 · 直播拉新 15 人</span>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">+¥218.00</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
